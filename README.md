@@ -51,3 +51,9 @@ brew install zqxwce/tap/vphone-ws
 ./scripts/bundle.sh          # swift build -c release + bundle .build/vphone-ws.app
 open .build/vphone-ws.app
 ```
+
+
+## Contributing
+By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
